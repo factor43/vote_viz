@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northern Victoria 2026 · Distribution of preferences</title>
+<link rel="stylesheet" href="style.css"></head><body><main>
+<header><h1>Northern Victoria</h1><p>2026 Victorian state election · Legislative Council · Distribution of preferences</p></header>
+<div class="stats"><span>Formal votes <b id="formal"></b></span><span>Quota <b id="quota"></b></span><span>Seats <b>5</b></span><span>Informal <b id="informal"></b></span><span>Turnout <b id="turnout"></b></span></div>
+<div class="toolbar"><div class="controls"><button id="restart" aria-label="Restart" title="Restart (Home)">⏮</button><button id="prev" aria-label="Previous count" title="Previous count (left arrow)">◀</button><button id="play">▶ Play</button><button id="next" aria-label="Next count" title="Next count (right arrow)">▶|</button><label>Speed <select id="speed"><option value="1">1×</option><option value="1.5">1.5×</option><option value="2.5">2.5×</option></select></label></div>
+<div class="progress"><label for="count">Count <strong id="count-label"></strong></label><input type="range" id="count" min="1" max="130" value="1"></div></div>
+<div class="layout"><section class="results" aria-label="Candidate totals"><div class="board-head"><span>Candidates <small>ordered by current vote value</small></span><span id="quota-label"></span></div><div class="board" id="board"></div><p class="legend">Bars show each candidate’s current vote value. Elected candidates retain a quota when their surplus is distributed. A candidate may be excluded across several counts.</p></section>
+<aside class="panel" aria-live="polite"><div id="caption"></div><div id="flows"></div></aside></div>
+<footer>Source: Victorian Electoral Commission, <a href="https://vec.vic.gov.au/results/2026-results/region-election-page/region-summary-page/Northern-Victoria-Region-results">Northern Victoria Region results</a> and the supplied distribution of preferences workbook. Figures are vote values, which can differ from the number of ballot papers; gain/loss records rounding adjustments.</footer>
+</main><script src="data.js"></script><script src="app.js"></script></body></html>

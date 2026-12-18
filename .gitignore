@@ -1,0 +1,11 @@
+# Source materials, import tools and local reference example.
+# The static output in victoria_2006 is ready to publish.
+data/
+tools/
+example/
+
+# Local Python and editor artifacts
+__pycache__/
+*.py[cod]
+.venv/
+.vscode/

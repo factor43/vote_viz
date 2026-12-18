@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Distribution of preferences</title>
+<link rel="stylesheet" href="../shared/style.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>District results</h1>
+    <p>Legislative Assembly · Distribution of preferences</p>
+  </header>
+  <div class="stats">
+    <span>Formal votes <b id="formal"></b></span>
+    <span>Absolute majority <b id="majority"></b></span>
+    <span>Informal <b id="informal"></b></span>
+    <span>Turnout <b id="turnout"></b></span>
+  </div>
+
+  <div class="toolbar">
+    <div class="controls">
+      <button id="restart" title="Restart (Home)">⏮</button>
+      <button id="prev" title="Previous count (←)">◀</button>
+      <button id="play" title="Play / pause (Space)">▶ Play</button>
+      <button id="next" title="Next count (→)">▶︎|</button>
+      <select id="speed" title="Animation speed">
+        <option value="1" selected>1×</option>
+        <option value="1.5">1.5×</option>
+        <option value="2.5">2.5×</option>
+      </select>
+    </div>
+    <div class="timeline" id="timeline"></div>
+  </div>
+
+  <div class="layout">
+    <div>
+      <div id="board">
+        <div class="layer" id="bgLayer"></div>
+        <div class="layer" id="majLayer"></div>
+        <svg id="flows"></svg>
+        <div class="layer" id="fgLayer"></div>
+      </div>
+      <div class="legend">Each bar is split by where its votes came from: the candidate's own first preferences, then each transfer in the colour of the excluded candidate it came from.</div>
+    </div>
+    <aside class="panel" id="panel"></aside>
+  </div>
+
+  <footer>
+    Source: Victorian Electoral Commission, <a id="source" href="#">distribution of preferences</a>. Transfer colours identify the candidate excluded at that count, including ballots they received in earlier counts. No ballots exhausted during the count.
+  </footer>
+</main>
+
+<script src="data.js"></script>
+<script src="../shared/app.js"></script>
+</body>
+</html>
+
